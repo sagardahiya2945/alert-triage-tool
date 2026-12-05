@@ -1,0 +1,607 @@
+{
+  "summary": {
+    "alerts_ingested": 31,
+    "alerts_suppressed": 9,
+    "duplicates_collapsed": 9,
+    "unique_alerts": 13,
+    "incidents_created": 5,
+    "by_priority": {
+      "P1": 2,
+      "P2": 1,
+      "P3": 1,
+      "P4": 1
+    }
+  },
+  "incidents": [
+    {
+      "entity": "FIN-SRV-01",
+      "asset": {
+        "criticality": "critical",
+        "owner": "IT Operations",
+        "type": "file & application server"
+      },
+      "score": 98,
+      "priority": "P1",
+      "score_breakdown": [
+        {
+          "factor": "Base severity",
+          "points": 45,
+          "detail": "highest alert severity: high"
+        },
+        {
+          "factor": "Asset criticality",
+          "points": 20,
+          "detail": "FIN-SRV-01 asset criticality: critical"
+        },
+        {
+          "factor": "Known-bad IoC match",
+          "points": 20,
+          "detail": "IP 185.220.101.47"
+        },
+        {
+          "factor": "MITRE ATT&CK tactic",
+          "points": 10,
+          "detail": "highest-weighted tactic: credential-access"
+        },
+        {
+          "factor": "Alert volume",
+          "points": 3,
+          "detail": "8 raw alert(s) in this incident"
+        }
+      ],
+      "first_seen": "2026-11-30T09:02:11Z",
+      "last_seen": "2026-11-30T09:09:03Z",
+      "raw_alert_count": 8,
+      "unique_alert_count": 4,
+      "users": [
+        "admin",
+        "oracle",
+        "root",
+        "svc-backup"
+      ],
+      "tactics": [
+        "credential-access"
+      ],
+      "techniques": [
+        "T1110.001"
+      ],
+      "rules": [
+        "SSH failed password"
+      ],
+      "alerts": [
+        {
+          "alert_id": "A-001",
+          "timestamp": "2026-11-30T09:02:11Z",
+          "last_seen": "2026-11-30T09:09:03Z",
+          "count": 4,
+          "source": "SIEM",
+          "rule": "SSH failed password",
+          "user": "admin",
+          "src_ip": "185.220.101.47",
+          "dst_ip": "10.0.4.10",
+          "domain": "",
+          "mitre_tactic": "credential-access",
+          "mitre_technique": "T1110.001",
+          "severity": "high",
+          "description": "Failed SSH password authentication for account 'admin'"
+        },
+        {
+          "alert_id": "A-003",
+          "timestamp": "2026-11-30T09:03:15Z",
+          "last_seen": "2026-11-30T09:06:10Z",
+          "count": 2,
+          "source": "SIEM",
+          "rule": "SSH failed password",
+          "user": "root",
+          "src_ip": "185.220.101.47",
+          "dst_ip": "10.0.4.10",
+          "domain": "",
+          "mitre_tactic": "credential-access",
+          "mitre_technique": "T1110.001",
+          "severity": "high",
+          "description": "Failed SSH password authentication for account 'root'"
+        },
+        {
+          "alert_id": "A-005",
+          "timestamp": "2026-11-30T09:05:31Z",
+          "last_seen": "2026-11-30T09:05:31Z",
+          "count": 1,
+          "source": "SIEM",
+          "rule": "SSH failed password",
+          "user": "svc-backup",
+          "src_ip": "185.220.101.47",
+          "dst_ip": "10.0.4.10",
+          "domain": "",
+          "mitre_tactic": "credential-access",
+          "mitre_technique": "T1110.001",
+          "severity": "high",
+          "description": "Failed SSH password authentication for account 'svc-backup'"
+        },
+        {
+          "alert_id": "A-007",
+          "timestamp": "2026-11-30T09:07:44Z",
+          "last_seen": "2026-11-30T09:07:44Z",
+          "count": 1,
+          "source": "SIEM",
+          "rule": "SSH failed password",
+          "user": "oracle",
+          "src_ip": "185.220.101.47",
+          "dst_ip": "10.0.4.10",
+          "domain": "",
+          "mitre_tactic": "credential-access",
+          "mitre_technique": "T1110.001",
+          "severity": "high",
+          "description": "Failed SSH password authentication for account 'oracle'"
+        }
+      ],
+      "incident_id": "INC-001"
+    },
+    {
+      "entity": "WS-FIN-014",
+      "asset": {
+        "criticality": "high",
+        "owner": "Finance",
+        "type": "finance workstation"
+      },
+      "score": 92,
+      "priority": "P1",
+      "score_breakdown": [
+        {
+          "factor": "Base severity",
+          "points": 45,
+          "detail": "highest alert severity: high"
+        },
+        {
+          "factor": "Asset criticality",
+          "points": 12,
+          "detail": "WS-FIN-014 asset criticality: high"
+        },
+        {
+          "factor": "Known-bad IoC match",
+          "points": 20,
+          "detail": "IP 91.198.174.20; domain cdn-update-service.xyz; sha256 a3f5c8e19b2d47f0\u2026"
+        },
+        {
+          "factor": "MITRE ATT&CK tactic",
+          "points": 12,
+          "detail": "highest-weighted tactic: command-and-control"
+        },
+        {
+          "factor": "Alert volume",
+          "points": 3,
+          "detail": "6 raw alert(s) in this incident"
+        }
+      ],
+      "first_seen": "2026-11-30T08:15:00Z",
+      "last_seen": "2026-11-30T11:47:52Z",
+      "raw_alert_count": 6,
+      "unique_alert_count": 2,
+      "users": [
+        "priya.sharma"
+      ],
+      "tactics": [
+        "command-and-control"
+      ],
+      "techniques": [
+        "T1071.001"
+      ],
+      "rules": [
+        "HTTP POST to rare external IP",
+        "Periodic DNS query to rare domain"
+      ],
+      "alerts": [
+        {
+          "alert_id": "A-009",
+          "timestamp": "2026-11-30T08:15:00Z",
+          "last_seen": "2026-11-30T11:15:20Z",
+          "count": 4,
+          "source": "EDR",
+          "rule": "Periodic DNS query to rare domain",
+          "user": "priya.sharma",
+          "src_ip": "10.0.5.14",
+          "dst_ip": "91.198.174.20",
+          "domain": "cdn-update-service.xyz",
+          "mitre_tactic": "command-and-control",
+          "mitre_technique": "T1071.001",
+          "severity": "high",
+          "description": "DNS query to cdn-update-service.xyz every ~60 minutes from process update-helper.exe (unsigned)"
+        },
+        {
+          "alert_id": "A-013",
+          "timestamp": "2026-11-30T09:47:31Z",
+          "last_seen": "2026-11-30T11:47:52Z",
+          "count": 2,
+          "source": "EDR",
+          "rule": "HTTP POST to rare external IP",
+          "user": "priya.sharma",
+          "src_ip": "10.0.5.14",
+          "dst_ip": "91.198.174.20",
+          "domain": "",
+          "mitre_tactic": "command-and-control",
+          "mitre_technique": "T1071.001",
+          "severity": "high",
+          "description": "Small HTTP POST (412 bytes) to 91.198.174.20 every ~2 hours from update-helper.exe"
+        }
+      ],
+      "incident_id": "INC-002"
+    },
+    {
+      "entity": "WS-HR-003",
+      "asset": {
+        "criticality": "medium",
+        "owner": "Human Resources",
+        "type": "HR workstation"
+      },
+      "score": 61,
+      "priority": "P2",
+      "score_breakdown": [
+        {
+          "factor": "Base severity",
+          "points": 45,
+          "detail": "highest alert severity: high"
+        },
+        {
+          "factor": "Asset criticality",
+          "points": 6,
+          "detail": "WS-HR-003 asset criticality: medium"
+        },
+        {
+          "factor": "Known-bad IoC match",
+          "points": 0,
+          "detail": "no indicator matches the IoC list"
+        },
+        {
+          "factor": "MITRE ATT&CK tactic",
+          "points": 10,
+          "detail": "highest-weighted tactic: credential-access"
+        },
+        {
+          "factor": "Alert volume",
+          "points": 0,
+          "detail": "3 raw alert(s) in this incident"
+        }
+      ],
+      "first_seen": "2026-11-30T10:02:33Z",
+      "last_seen": "2026-11-30T10:31:17Z",
+      "raw_alert_count": 3,
+      "unique_alert_count": 3,
+      "users": [
+        "aisha.khan"
+      ],
+      "tactics": [
+        "credential-access",
+        "execution",
+        "initial-access"
+      ],
+      "techniques": [
+        "T1003.001",
+        "T1059.001",
+        "T1566.002"
+      ],
+      "rules": [
+        "LSASS memory access by unsigned process",
+        "Suspicious PowerShell with encoded command",
+        "User clicked phishing URL"
+      ],
+      "alerts": [
+        {
+          "alert_id": "A-015",
+          "timestamp": "2026-11-30T10:02:33Z",
+          "last_seen": "2026-11-30T10:02:33Z",
+          "count": 1,
+          "source": "Email Gateway",
+          "rule": "User clicked phishing URL",
+          "user": "aisha.khan",
+          "src_ip": "10.0.6.23",
+          "dst_ip": "45.155.204.9",
+          "domain": "secure-docs-verify.top",
+          "mitre_tactic": "initial-access",
+          "mitre_technique": "T1566.002",
+          "severity": "medium",
+          "description": "User clicked a link in an email flagged as phishing 4 minutes earlier; landed on a credential-harvest page"
+        },
+        {
+          "alert_id": "A-016",
+          "timestamp": "2026-11-30T10:09:51Z",
+          "last_seen": "2026-11-30T10:09:51Z",
+          "count": 1,
+          "source": "EDR",
+          "rule": "Suspicious PowerShell with encoded command",
+          "user": "aisha.khan",
+          "src_ip": "10.0.6.23",
+          "dst_ip": "",
+          "domain": "",
+          "mitre_tactic": "execution",
+          "mitre_technique": "T1059.001",
+          "severity": "high",
+          "description": "powershell.exe spawned by WINWORD.EXE with a base64-encoded command line"
+        },
+        {
+          "alert_id": "A-017",
+          "timestamp": "2026-11-30T10:31:17Z",
+          "last_seen": "2026-11-30T10:31:17Z",
+          "count": 1,
+          "source": "EDR",
+          "rule": "LSASS memory access by unsigned process",
+          "user": "aisha.khan",
+          "src_ip": "10.0.6.23",
+          "dst_ip": "",
+          "domain": "",
+          "mitre_tactic": "credential-access",
+          "mitre_technique": "T1003.001",
+          "severity": "high",
+          "description": "Unsigned process read LSASS process memory (GrantedAccess 0x1010)"
+        }
+      ],
+      "incident_id": "INC-003"
+    },
+    {
+      "entity": "VPN-GW-01",
+      "asset": {
+        "criticality": "high",
+        "owner": "Network Team",
+        "type": "VPN gateway"
+      },
+      "score": 50,
+      "priority": "P3",
+      "score_breakdown": [
+        {
+          "factor": "Base severity",
+          "points": 30,
+          "detail": "highest alert severity: medium"
+        },
+        {
+          "factor": "Asset criticality",
+          "points": 12,
+          "detail": "VPN-GW-01 asset criticality: high"
+        },
+        {
+          "factor": "Known-bad IoC match",
+          "points": 0,
+          "detail": "no indicator matches the IoC list"
+        },
+        {
+          "factor": "MITRE ATT&CK tactic",
+          "points": 8,
+          "detail": "highest-weighted tactic: initial-access"
+        },
+        {
+          "factor": "Alert volume",
+          "points": 0,
+          "detail": "1 raw alert(s) in this incident"
+        }
+      ],
+      "first_seen": "2026-11-30T11:42:05Z",
+      "last_seen": "2026-11-30T11:42:05Z",
+      "raw_alert_count": 1,
+      "unique_alert_count": 1,
+      "users": [
+        "vikram.mehta"
+      ],
+      "tactics": [
+        "initial-access"
+      ],
+      "techniques": [
+        "T1078"
+      ],
+      "rules": [
+        "Successful sign-in from unusual country"
+      ],
+      "alerts": [
+        {
+          "alert_id": "A-018",
+          "timestamp": "2026-11-30T11:42:05Z",
+          "last_seen": "2026-11-30T11:42:05Z",
+          "count": 1,
+          "source": "IdP",
+          "rule": "Successful sign-in from unusual country",
+          "user": "vikram.mehta",
+          "src_ip": "103.75.190.8",
+          "dst_ip": "10.0.0.1",
+          "domain": "",
+          "mitre_tactic": "initial-access",
+          "mitre_technique": "T1078",
+          "severity": "medium",
+          "description": "Successful VPN sign-in from an IP geolocated to a country the user has never connected from; previous sign-in 38 minutes earlier was from the office"
+        }
+      ],
+      "incident_id": "INC-004"
+    },
+    {
+      "entity": "LAB-PC-07",
+      "asset": {
+        "criticality": "low",
+        "owner": "IT Support",
+        "type": "training lab PC"
+      },
+      "score": 21,
+      "priority": "P4",
+      "score_breakdown": [
+        {
+          "factor": "Base severity",
+          "points": 15,
+          "detail": "highest alert severity: low"
+        },
+        {
+          "factor": "Asset criticality",
+          "points": 2,
+          "detail": "LAB-PC-07 asset criticality: low"
+        },
+        {
+          "factor": "Known-bad IoC match",
+          "points": 0,
+          "detail": "no indicator matches the IoC list"
+        },
+        {
+          "factor": "MITRE ATT&CK tactic",
+          "points": 4,
+          "detail": "highest-weighted tactic: discovery"
+        },
+        {
+          "factor": "Alert volume",
+          "points": 0,
+          "detail": "4 raw alert(s) in this incident"
+        }
+      ],
+      "first_seen": "2026-11-30T13:05:00Z",
+      "last_seen": "2026-11-30T13:07:29Z",
+      "raw_alert_count": 4,
+      "unique_alert_count": 3,
+      "users": [
+        "tom.becker"
+      ],
+      "tactics": [
+        "discovery"
+      ],
+      "techniques": [
+        "T1046"
+      ],
+      "rules": [
+        "Internal port scan detected"
+      ],
+      "alerts": [
+        {
+          "alert_id": "A-019",
+          "timestamp": "2026-11-30T13:05:00Z",
+          "last_seen": "2026-11-30T13:06:12Z",
+          "count": 2,
+          "source": "Network IDS",
+          "rule": "Internal port scan detected",
+          "user": "tom.becker",
+          "src_ip": "10.0.3.7",
+          "dst_ip": "10.0.3.15",
+          "domain": "",
+          "mitre_tactic": "discovery",
+          "mitre_technique": "T1046",
+          "severity": "low",
+          "description": "Host scanned 10.0.3.15 on 212 TCP ports in 30 seconds"
+        },
+        {
+          "alert_id": "A-020",
+          "timestamp": "2026-11-30T13:05:40Z",
+          "last_seen": "2026-11-30T13:05:40Z",
+          "count": 1,
+          "source": "Network IDS",
+          "rule": "Internal port scan detected",
+          "user": "tom.becker",
+          "src_ip": "10.0.3.7",
+          "dst_ip": "10.0.3.16",
+          "domain": "",
+          "mitre_tactic": "discovery",
+          "mitre_technique": "T1046",
+          "severity": "low",
+          "description": "Host scanned 10.0.3.16 on 198 TCP ports in 30 seconds"
+        },
+        {
+          "alert_id": "A-022",
+          "timestamp": "2026-11-30T13:07:29Z",
+          "last_seen": "2026-11-30T13:07:29Z",
+          "count": 1,
+          "source": "Network IDS",
+          "rule": "Internal port scan detected",
+          "user": "tom.becker",
+          "src_ip": "10.0.3.7",
+          "dst_ip": "10.0.3.22",
+          "domain": "",
+          "mitre_tactic": "discovery",
+          "mitre_technique": "T1046",
+          "severity": "low",
+          "description": "Host scanned 10.0.3.22 on 176 TCP ports in 30 seconds"
+        }
+      ],
+      "incident_id": "INC-005"
+    }
+  ],
+  "suppressed": [
+    {
+      "alert_id": "A-027",
+      "timestamp": "2026-11-30T02:12:00Z",
+      "rule": "Service installed via PsExec",
+      "host": "FIN-SRV-01",
+      "user": "svc-deployer",
+      "suppression_id": "SUP-002",
+      "suppression_name": "SCCM deployment account",
+      "reason": "Approved change CHG-2314: svc-deployer installs services via PsExec during the 02:00-04:00 maintenance window."
+    },
+    {
+      "alert_id": "A-028",
+      "timestamp": "2026-11-30T02:14:37Z",
+      "rule": "Service installed via PsExec",
+      "host": "DB-SRV-01",
+      "user": "svc-deployer",
+      "suppression_id": "SUP-002",
+      "suppression_name": "SCCM deployment account",
+      "reason": "Approved change CHG-2314: svc-deployer installs services via PsExec during the 02:00-04:00 maintenance window."
+    },
+    {
+      "alert_id": "A-029",
+      "timestamp": "2026-11-30T02:19:55Z",
+      "rule": "Service installed via PsExec",
+      "host": "WEB-SRV-02",
+      "user": "svc-deployer",
+      "suppression_id": "SUP-002",
+      "suppression_name": "SCCM deployment account",
+      "reason": "Approved change CHG-2314: svc-deployer installs services via PsExec during the 02:00-04:00 maintenance window."
+    },
+    {
+      "alert_id": "A-030",
+      "timestamp": "2026-11-30T03:00:12Z",
+      "rule": "Large outbound data transfer",
+      "host": "FIN-SRV-01",
+      "user": "svc-backup-agent",
+      "suppression_id": "SUP-003",
+      "suppression_name": "Nightly backup egress",
+      "reason": "Nightly backup job to the contracted storage provider; volume verified against the backup schedule."
+    },
+    {
+      "alert_id": "A-031",
+      "timestamp": "2026-11-30T03:00:12Z",
+      "rule": "Large outbound data transfer",
+      "host": "FIN-SRV-01",
+      "user": "svc-backup-agent",
+      "suppression_id": "SUP-003",
+      "suppression_name": "Nightly backup egress",
+      "reason": "Nightly backup job to the contracted storage provider; volume verified against the backup schedule."
+    },
+    {
+      "alert_id": "A-023",
+      "timestamp": "2026-11-30T07:00:14Z",
+      "rule": "Port scan detected by IDS",
+      "host": "WEB-SRV-02",
+      "user": "",
+      "suppression_id": "SUP-001",
+      "suppression_name": "Approved vulnerability scanner",
+      "reason": "Weekly Nessus scan from the security team's scanner (change calendar SCAN-WEEKLY); findings are tracked in the vulnerability management programme, not the SOC queue."
+    },
+    {
+      "alert_id": "A-024",
+      "timestamp": "2026-11-30T07:00:31Z",
+      "rule": "Port scan detected by IDS",
+      "host": "FIN-SRV-01",
+      "user": "",
+      "suppression_id": "SUP-001",
+      "suppression_name": "Approved vulnerability scanner",
+      "reason": "Weekly Nessus scan from the security team's scanner (change calendar SCAN-WEEKLY); findings are tracked in the vulnerability management programme, not the SOC queue."
+    },
+    {
+      "alert_id": "A-025",
+      "timestamp": "2026-11-30T07:01:02Z",
+      "rule": "Port scan detected by IDS",
+      "host": "WS-FIN-014",
+      "user": "",
+      "suppression_id": "SUP-001",
+      "suppression_name": "Approved vulnerability scanner",
+      "reason": "Weekly Nessus scan from the security team's scanner (change calendar SCAN-WEEKLY); findings are tracked in the vulnerability management programme, not the SOC queue."
+    },
+    {
+      "alert_id": "A-026",
+      "timestamp": "2026-11-30T07:01:45Z",
+      "rule": "Port scan detected by IDS",
+      "host": "DB-SRV-01",
+      "user": "",
+      "suppression_id": "SUP-001",
+      "suppression_name": "Approved vulnerability scanner",
+      "reason": "Weekly Nessus scan from the security team's scanner (change calendar SCAN-WEEKLY); findings are tracked in the vulnerability management programme, not the SOC queue."
+    }
+  ]
+}
