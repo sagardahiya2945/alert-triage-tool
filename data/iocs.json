@@ -1,0 +1,1 @@
+{"_comment":"Known-bad indicators. In production this file would be generated from a threat-intel feed (e.g. MISP, abuse.ch) -- here it is a small hand-maintained list so the tool runs fully offline.","domains":["cdn-update-service.xyz"],"hashes":["a3f5c8e19b2d47f0a6c1e8d3b5f70924c8e1a6d4b7f09325e8a1c6d9b4f70835a2"],"ips":["185.220.101.47","91.198.174.20"]}
